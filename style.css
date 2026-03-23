@@ -1,0 +1,29 @@
+body {
+  background-color: #1a1a41;
+}
+.title {
+  color: yellow;
+  padding: 20px;
+  text-align: left;
+}
+.internet {
+  color: white;
+}
+.div {
+  background-color: #626278;
+  color: yellow;
+  border-radius: 15px;
+}
+.img {
+  border: 2px solid yellow;
+  border-radius: 15px;
+  margin-top: 20px;
+}
+.yellow {
+  border: 2px solid yellow;
+  border-radius: 15px;
+  background-color: #373757;
+}
+.white {
+  color: white;
+}
